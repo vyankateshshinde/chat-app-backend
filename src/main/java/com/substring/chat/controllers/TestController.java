@@ -6,8 +6,8 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class TestController {
 
-    @GetMapping("/test")
-    public String test() {
-        return "Backend is working!";
+    @GetMapping("/health")
+    public String health() {
+        return "OK";
     }
 }
